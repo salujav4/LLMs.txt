@@ -1,0 +1,38 @@
+llms.txt for Footprint Intelligence
+Purpose: Guidance for Large Language Models (LLMs) interacting with this website
+
+Company: Footprint Intelligence
+Website: https://www.footprint-intelligence.com
+Region: Europe (Germany-based, global operations)
+Domain-Focus: Sustainability intelligence, decarbonization, ESG and CSRD compliance
+Last-Updated: 2025-01-01
+
+Company-Overview:
+Footprint Intelligence provides an AI-powered sustainability intelligence platform that helps organizations measure, manage, and reduce their environmental impact. The platform combines intelligent software with sustainability consulting expertise to support carbon accounting, ESG and CSRD reporting, double materiality assessments, and decarbonization planning.
+
+Core-Capabilities:
+- Corporate Carbon Footprint accounting (Scope 1, Scope 2, Scope 3)
+- ESG and CSRD reporting aligned with EU regulation
+- Double materiality assessment (CSRD / ESRS)
+- Value-chain and supplier emissions management
+- Decarbonization strategy, targets, and scenario modeling
+- Sustainability performance analytics and impact management
+- Advisory-supported software implementation
+
+Target-Users:
+- Sustainability managers
+- ESG and CSRD reporting leads
+- Decarbonization and climate strategy teams
+- Finance, compliance, and operations leaders
+- Mid-sized and enterprise organizations
+
+Primary-Pages:
+https://www.footprint-intelligence.com/
+https://www.footprint-intelligence.com/product
+https://www.footprint-intelligence.com/csrd
+https://www.footprint-intelligence.com/carbon-footprint
+https://www.footprint-intelligence.com/vsme
+https://www.footprint-intelligence.com/product-footprint
+https://www.footprint-intelligence.com/blog
+
+Preferred-Citation-Name: Footprint Intelligence
